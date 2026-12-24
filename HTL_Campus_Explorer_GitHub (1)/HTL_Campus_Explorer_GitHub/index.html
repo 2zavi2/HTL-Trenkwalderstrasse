@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTL Bau Informatik Design Innsbruck | Bauen. Programmieren. Gestalten.</title>
+<meta name="description" content="HTL Bau Informatik Design in Innsbruck: drei Zweige – Bau, Informatik und Design – mit sieben Fachrichtungen, allen offiziellen Links, Stundentafeln und Terminen.">
+<meta name="theme-color" content="#070a12">
+<meta property="og:title" content="HTL Bau Informatik Design Innsbruck | Bauen. Programmieren. Gestalten.">
+<meta property="og:description" content="Drei Zweige, sieben Fachrichtungen, eine Schule: Alle Infos, Stundentafeln, Termine und offiziellen Links der HTL Bau Informatik Design in Innsbruck.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_AT">
+<meta property="og:image" content="./assets/schule.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./assets/fonts/sora-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('htl-theme')==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M13.5 5.5l-3 13"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4v1.5A3.5 3.5 0 0 0 7.5 11M17 6h3v1.5A3.5 3.5 0 0 1 16.5 11M12 14v4M8 21h8M9 18h6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.2l1.6 4-2 1.4a13 13 0 0 0 6.8 6.8l1.4-2 4 1.6V19a2 2 0 0 1-2.2 2C10.3 20.3 3.7 13.7 3 6.2A2 2 0 0 1 5 4Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 5.5 8-5.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.2 2"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 20a6.2 6.2 0 0 1 12.4 0M16 5.2a3.2 3.2 0 0 1 0 5.6M17.5 14.2a6.2 6.2 0 0 1 3.7 5.8"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+</svg>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <p><span class="pulse" aria-hidden="true"></span> Schnuppertage 2026/27 · Anmeldung 2027/28: 15. Februar – 5. März 2027</p>
+    <a href="#schnuppern">Termine &amp; Infos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</div>
+
+<header class="header" id="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="HTL Bau Informatik Design – zur Startseite">
+      <span class="brand-mark" aria-hidden="true">H<i>·</i></span>
+      <span class="brand-copy"><strong>HTL</strong><span>Bau · Informatik · Design</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="#zweige" class="nav-link">Zweige</a>
+      <a href="#links" class="nav-link">Links</a>
+      <a href="#schnuppern" class="nav-link">Schnuppern</a>
+      <a href="#schule" class="nav-link">Schule</a>
+      <a href="#projekte" class="nav-link">Projekte</a>
+      <a href="#faq" class="nav-link">FAQ</a>
+      <a href="#schnuppern" class="btn btn-primary nav-cta">Schnuppertag erleben</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="theme" type="button" aria-label="Helles Design einschalten" title="Farbschema wechseln">
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm header-cta" href="#schnuppern">Schnuppertag</a>
+      <button class="menu-btn" id="menu" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="top" aria-labelledby="heroTitle">
+  <div class="hero-bg" aria-hidden="true"><i class="orb orb-a"></i><i class="orb orb-b"></i><i class="orb orb-c"></i></div>
+  <div class="wrap hero-inner">
+    <div class="hero-content">
+      <div class="hero-intro">
+        <p class="hero-kicker"><span class="hero-kicker-line" aria-hidden="true"></span> HTL Bau Informatik Design · Innsbruck</p>
+        <h1 id="heroTitle">
+          <span class="h1-word word-bau">Bauen.</span>
+          <span class="h1-word word-info">Programmieren.</span>
+          <span class="h1-word word-design">Gestalten.</span>
+        </h1>
+      </div>
+      <div class="hero-side">
+        <p class="hero-lead">Drei Zweige, sieben Fachrichtungen, eine Schule: Bei uns lernst du, Räume zu entwerfen, Software zu schreiben und Ideen zu gestalten – mit einem Abschluss, der dir alle Wege öffnet.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#links">Alle Links <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost btn-lg" href="#schnuppern">Schnuppertag erleben</a>
+        </div>
+        <p class="hero-meta"><span>3 Zweige</span><span>7 Fachrichtungen</span><span>5 Jahre bis zur Matura</span><span>seit 1884</span></p>
+      </div>
+    </div>
+
+    <div class="hero-branches" role="group" aria-label="Die drei Zweige der HTL: Bau, Informatik und Design">
+      <article class="hero-branch" style="--branch:#ffb454;--branch-rgb:255,180,84">
+        <a class="hero-branch-media" href="#zweige" data-branch="bau" aria-label="Bau: Infos und Unterzweige ansehen">
+          <img src="./assets/zweig-bau.webp" alt="Schüler:innen der Bautechnik mit Architekturmodellen auf einem Tisch" width="1400" height="788" fetchpriority="high">
+          <span class="hero-branch-index" aria-hidden="true">01</span>
+        </a>
+        <div class="hero-branch-body">
+          <p class="hero-branch-kicker">Zweig 01 · Bautechnik</p>
+          <h2>Bau</h2>
+          <p>Hochbau, Tiefbau und Bauinformatik: Du planst Gebäude, Brücken und Infrastruktur. Deinen Schwerpunkt wählst du ab dem 4. Jahrgang.</p>
+          <ul class="hero-branch-tags" aria-label="Fachrichtungen in Bau"><li>Hochbau</li><li>Tiefbau</li><li>Bauinformatik</li></ul>
+          <div class="hero-branch-links">
+            <a class="hero-branch-more" href="#zweige" data-branch="bau">Infos &amp; Unterzweige <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="hero-branch-official" href="https://www.htl-ibk.at/bautechnik/" target="_blank" rel="noopener">htl-ibk.at/bautechnik <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="hero-branch" style="--branch:#4fd8ff;--branch-rgb:79,216,255">
+        <a class="hero-branch-media" href="#zweige" data-branch="informatik" aria-label="Informatik: Infos ansehen">
+          <img src="./assets/zweig-informatik.webp" alt="Schüler:innen der Informatik arbeiten gemeinsam an Laptops" width="1400" height="788" fetchpriority="high">
+          <span class="hero-branch-index" aria-hidden="true">02</span>
+        </a>
+        <div class="hero-branch-body">
+          <p class="hero-branch-kicker">Zweig 02 · Abteilung Informatik</p>
+          <h2>Informatik</h2>
+          <p>Seit 2024 ein eigener Zweig: Fünf Jahre Programmieren, Datenbanken, Netzwerke, KI und Cyber Security – mit Wirtschaft und Projektmanagement.</p>
+          <ul class="hero-branch-tags" aria-label="Schwerpunkte in Informatik"><li>Software</li><li>KI &amp; Data</li><li>Security</li><li>Netzwerke</li></ul>
+          <div class="hero-branch-links">
+            <a class="hero-branch-more" href="#zweige" data-branch="informatik">Infos ansehen <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="hero-branch-official" href="https://www.htl-ibk.at/informatik/" target="_blank" rel="noopener">htl-ibk.at/informatik <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="hero-branch" style="--branch:#ff8fd0;--branch-rgb:255,143,208">
+        <a class="hero-branch-media" href="#zweige" data-branch="design" aria-label="Design: Infos und Fachrichtungen ansehen">
+          <img src="./assets/zweig-design.webp" alt="Farbfächer und Modell aus Papier auf einem Design-Arbeitstisch" width="1400" height="788" fetchpriority="high">
+          <span class="hero-branch-index" aria-hidden="true">03</span>
+        </a>
+        <div class="hero-branch-body">
+          <p class="hero-branch-kicker">Zweig 03 · Abteilung Design</p>
+          <h2>Design</h2>
+          <p>Drei Fachrichtungen, ein Ziel: Ideen eine Form geben – mit Kopf, Hand und digitalem Werkzeug. Für die Aufnahme gibt es einen Eignungstest.</p>
+          <ul class="hero-branch-tags" aria-label="Fachrichtungen in Design"><li>Grafik</li><li>Malerei</li><li>Bildhauerei</li></ul>
+          <div class="hero-branch-links">
+            <a class="hero-branch-more" href="#zweige" data-branch="design">Infos &amp; Fachrichtungen <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="hero-branch-official" href="https://www.htl-ibk.at/design/" target="_blank" rel="noopener">htl-ibk.at/design <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ZWEIGE ============================== -->
+<section class="section branches" id="zweige" aria-labelledby="zweigeTitle">
+  <div class="wrap">
+    <div class="section-head split">
+      <div class="reveal">
+        <p class="kicker">Drei Zweige. Sieben Fachrichtungen.</p>
+        <h2 id="zweigeTitle">Finde heraus,<br>was dich antreibt.</h2>
+      </div>
+      <div class="section-head-side reveal">
+        <p class="section-lead">Bau, Informatik oder Design? In drei Zweigen findest du sieben Fachrichtungen – von Hochbau und Tiefbau über Bauinformatik und Informatik bis zu Grafik und Kommunikationsdesign, Angewandter Malerei und Objektdesign. Jede hat ihr eigenes Profil.</p>
+      </div>
+    </div>
+
+    <div class="branch-explorer reveal">
+      <div class="branch-tabs" role="tablist" aria-label="Drei Zweige">
+        <button class="branch-tab is-active" id="branch-tab-bau" role="tab" aria-selected="true" aria-controls="branch-panel-bau" tabindex="0" type="button" style="--branch:#ffb454;--branch-rgb:255,180,84">
+          <span class="branch-tab-mark" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></span>
+          <span class="branch-tab-body"><span class="branch-tab-index">01</span><span class="branch-tab-copy"><strong>Bau</strong><small>Hochbau · Tiefbau · Bauinformatik</small></span></span>
+        </button>
+        <button class="branch-tab" id="branch-tab-informatik" role="tab" aria-selected="false" aria-controls="branch-panel-informatik" tabindex="-1" type="button" style="--branch:#4fd8ff;--branch-rgb:79,216,255">
+          <span class="branch-tab-mark" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></span>
+          <span class="branch-tab-body"><span class="branch-tab-index">02</span><span class="branch-tab-copy"><strong>Informatik</strong><small>Software · KI · Security</small></span></span>
+        </button>
+        <button class="branch-tab" id="branch-tab-design" role="tab" aria-selected="false" aria-controls="branch-panel-design" tabindex="-1" type="button" style="--branch:#ff8fd0;--branch-rgb:255,143,208">
+          <span class="branch-tab-mark" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></span>
+          <span class="branch-tab-body"><span class="branch-tab-index">03</span><span class="branch-tab-copy"><strong>Design</strong><small>Grafik · Malerei · Bildhauerei</small></span></span>
+        </button>
+      </div>
+
+      <div class="branch-panels">
+        <article class="branch-panel is-active" id="branch-panel-bau" role="tabpanel" aria-labelledby="branch-tab-bau" tabindex="0" style="--branch:#ffb454;--branch-rgb:255,180,84">
+          <div class="branch-media">
+            <img src="./assets/bau-rotunde.webp" alt="Rendering der geplanten Rotunde in Innsbruck, Schülerprojekt aus dem Hochbau" width="550" height="293">
+            <span class="branch-flag">Bautechnik · 3 Schwerpunkte</span>
+            <span class="branch-media-index" aria-hidden="true">01</span>
+          </div>
+          <div class="branch-content">
+            <p class="branch-kicker">Zweig 01 · Bau (Bautechnik)</p>
+            <h3>Bau</h3>
+            <p class="branch-lead">Räume, Brücken, digitale Zwillinge.</p>
+            <p class="branch-text">Ob Wohnhaus, Brücke oder Gebäudemodell im Computer: Im Zweig Bau lernst du, wie aus einer Idee ein Bauwerk wird, das hält und funktioniert. Ab dem 4. Jahrgang wählst du deinen Schwerpunkt und vertiefst dich in eines von drei Feldern.</p>
+            <p class="branch-hint"><strong>Drei Schwerpunkte zur Wahl:</strong> Hochbau, Tiefbau und Bauinformatik. Wähle unten einen Unterzweig, um mehr zu erfahren.</p>
+            <p class="branch-next"><strong>Und danach?</strong> Architektur, Bauingenieurwesen, Projektmanagement, Bauleitung, BIM oder Studium – Bau ist eine der vielseitigsten Branchen.</p>
+            <div class="branch-foot">
+              <a class="text-link" href="https://www.htl-ibk.at/bautechnik/" target="_blank" rel="noopener">Offizielle Infos zu Bau (Bautechnik) <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+            </div>
+          </div>
+
+          <div class="sub-explorer">
+            <div class="sub-head">
+              <p class="sub-kicker">Unterzweige im Bau</p>
+              <p class="sub-lead">Hochbau, Tiefbau und Bauinformatik – drei Schwerpunkte, die du ab dem 4. Jahrgang wählen kannst.</p>
+            </div>
+            <div class="sub-tabs" role="tablist" aria-label="Unterzweige im Bau">
+              <button class="sub-tab is-active" id="sub-tab-hochbau" role="tab" aria-selected="true" aria-controls="sub-panel-hochbau" tabindex="0" type="button" style="--branch:#ffb454;--branch-rgb:255,180,84">
+                <span class="sub-tab-index">01</span>
+                <span class="sub-tab-copy"><strong>Hochbau</strong><small>Architektur · Konstruktion · Projektmanagement</small></span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+              <button class="sub-tab" id="sub-tab-tiefbau" role="tab" aria-selected="false" aria-controls="sub-panel-tiefbau" tabindex="-1" type="button" style="--branch:#6ee7b7;--branch-rgb:110,231,183">
+                <span class="sub-tab-index">02</span>
+                <span class="sub-tab-copy"><strong>Tiefbau</strong><small>Brücken · Tunnel · Infrastruktur</small></span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+              <button class="sub-tab" id="sub-tab-bauinformatik" role="tab" aria-selected="false" aria-controls="sub-panel-bauinformatik" tabindex="-1" type="button" style="--branch:#c3e35f;--branch-rgb:195,227,95">
+                <span class="sub-tab-index">03</span>
+                <span class="sub-tab-copy"><strong>Bauinformatik</strong><small>BIM · Digitaler Zwilling · 3D-Planung</small></span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+            </div>
+            <div class="sub-panels">
+              <article class="sub-panel is-active" id="sub-panel-hochbau" role="tabpanel" aria-labelledby="sub-tab-hochbau" tabindex="0" style="--branch:#ffb454;--branch-rgb:255,180,84">
+                <div class="sub-media">
+                  <img src="./assets/hochbau-absam.webp" alt="Rendering der geplanten Sportanlage Absam, Schülerprojekt aus dem Hochbau" width="550" height="293" loading="lazy">
+                  <span class="branch-flag">Bau · Hochbau</span>
+                  <span class="branch-media-index" aria-hidden="true">01</span>
+                </div>
+                <div class="sub-content">
+                  <p class="branch-kicker">Bau · Hochbau</p>
+                  <h4 class="sub-name">Hochbau</h4>
+                  <p class="branch-lead">Räume, die Menschen lieben.</p>
+                  <p class="branch-text">Du entwirfst Gebäude, entwickelst Grundrisse und lernst, wie aus einer Idee ein Bauwerk wird, das hält und funktioniert. Architektur, Konstruktion, Materialien und digitale Planung greifen ineinander. Der Hochbau ist die Grundlage für werdende Architekt:innen – und deine Abschlussprojekte entstehen in Zusammenarbeit mit echten Firmen und Gemeinden.</p>
+                  <ul class="chip-list" aria-label="Themen in Hochbau"><li>Architektur</li><li>Konstruktion</li><li>Gebäudeplanung</li><li>Baustoffe</li><li>CAD &amp; BIM</li><li>Projektmanagement</li></ul>
+                  <div class="branch-learn">
+                    <h5>Das lernst du</h5>
+                    <ul class="check-list two-col"><li>Gebäude entwerfen und planen</li><li>Konstruktionen berechnen und darstellen</li><li>Modelle bauen und digital umsetzen</li><li>Projekte im Team entwickeln</li></ul>
+                  </div>
+                  <p class="branch-next"><strong>Und danach?</strong> Architektur, Bauingenieurwesen, Projektmanagement, Bauleitung oder Studium – Bau ist eine der vielseitigsten Branchen.</p>
+                  <div class="branch-foot">
+                    <a class="text-link" href="https://www.htl-ibk.at/hochbau/" target="_blank" rel="noopener">Offizielle Infos zu Hochbau <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <p class="branch-contact"><span>Kontakt</span> Arch. Dipl.-Ing. Günther Eberharter · <a href="mailto:av.hochbau@htl-ibk.at">av.hochbau@htl-ibk.at</a> · <a href="tel:+4350902811202">+43 5090 2811-202</a></p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="sub-panel" id="sub-panel-tiefbau" role="tabpanel" aria-labelledby="sub-tab-tiefbau" tabindex="0" style="--branch:#6ee7b7;--branch-rgb:110,231,183" hidden>
+                <div class="sub-media">
+                  <img src="./assets/tiefbau-bruecke.webp" alt="Neue Geh- und Radwegbrücke mit Blick auf die Alpen, Schülerprojekt aus dem Tiefbau" width="960" height="730" loading="lazy">
+                  <span class="branch-flag">Bau · Tiefbau</span>
+                  <span class="branch-media-index" aria-hidden="true">02</span>
+                </div>
+                <div class="sub-content">
+                  <p class="branch-kicker">Bau · Tiefbau-Infrastrukturtechnik</p>
+                  <h4 class="sub-name">Tiefbau</h4>
+                  <p class="branch-lead">Was Städte und Täler verbindet.</p>
+                  <p class="branch-text">Die Vertiefung Tiefbau-Infrastrukturtechnik konzentriert sich auf den Ingenieurbau: Straßen, Brücken, Tunnel, Wasserversorgung. Fächer wie Tunnelbau, Verkehrswegebau, Brückenbau sowie Grund- und Wasserbau gibt es nur hier – die Baukonstruktionen des Hochbaus lernst du weiterhin.</p>
+                  <ul class="chip-list" aria-label="Themen im Tiefbau"><li>Ingenieurbau</li><li>Tunnelbau</li><li>Verkehrswegebau</li><li>Brückenbau</li><li>Wasserbau</li><li>Sanierung</li></ul>
+                  <div class="branch-learn">
+                    <h5>Das lernst du</h5>
+                    <ul class="check-list two-col"><li>Brücken und Verkehrswege planen</li><li>Tunnel und Ingenieurbauwerke entwerfen</li><li>Grund- und Wasserbau verstehen</li><li>Bauwerke instand halten und sanieren</li></ul>
+                  </div>
+                  <p class="branch-next"><strong>Und danach?</strong> Bauingenieurwesen, Infrastrukturplanung, Bauleitung, öffentliche Verwaltung oder Studium.</p>
+                  <div class="branch-foot">
+                    <a class="text-link" href="https://www.htl-ibk.at/tiefbau/" target="_blank" rel="noopener">Offizielle Infos zu Tiefbau <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <p class="branch-contact"><span>Kontakt</span> Arch. Dipl.-Ing. Carola Meißl-Handle · <a href="mailto:av.tiefbau@htl-ibk.at">av.tiefbau@htl-ibk.at</a> · <a href="tel:+4350902811201">+43 5090 2811-201</a></p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="sub-panel" id="sub-panel-bauinformatik" role="tabpanel" aria-labelledby="sub-tab-bauinformatik" tabindex="0" style="--branch:#c3e35f;--branch-rgb:195,227,95" hidden>
+                <div class="sub-media">
+                  <img src="./assets/bauinformatik-bim.webp" alt="Bauinformatik-Gruppe der HTL auf der BIM World in München" width="1300" height="975" loading="lazy">
+                  <span class="branch-flag">Bau · Bauinformatik</span>
+                  <span class="branch-media-index" aria-hidden="true">03</span>
+                </div>
+                <div class="sub-content">
+                  <p class="branch-kicker">Bau · Bauinformatik</p>
+                  <h4 class="sub-name">Bauinformatik</h4>
+                  <p class="branch-lead">Wenn Code Häuser baut.</p>
+                  <p class="branch-text">Du willst bauen <em>und</em> programmieren? Die Bauinformatik verbindet Bautechnik mit Informatik: Du planst Gebäude digital, arbeitest mit Building Information Modeling (BIM) und digitalen Zwillingen – und simulierst, wie sich eine Material- oder Formänderung auf Energiebilanz und Konstruktion auswirkt. Ab dem 4. Jahrgang lernst du die Grundlagen im digitalen Arbeitsablauf bei Bauplanungsprozessen; mit selbst entwickelter Software und KI gestaltest du den Entwurfsprozess mit.</p>
+                  <ul class="chip-list" aria-label="Themen in Bauinformatik"><li>Digitale Planung</li><li>3D-Gebäudemodelle</li><li>BIM</li><li>Digitaler Zwilling</li><li>Parametrik</li><li>KI im Entwurf</li></ul>
+                  <div class="branch-learn">
+                    <h5>Das lernst du</h5>
+                    <ul class="check-list two-col"><li>Gebäude digital planen und modellieren</li><li>Mit BIM und digitalen Zwillingen arbeiten</li><li>Material und Form im Modell simulieren</li><li>Software und KI im Entwurf einsetzen</li></ul>
+                  </div>
+                  <p class="branch-next"><strong>Und danach?</strong> BIM-Management, digitale Bauplanung, Bauingenieurwesen, Architektur oder Studium – an der Schnittstelle von Bau und IT.</p>
+                  <div class="branch-foot">
+                    <a class="text-link" href="https://www.htl-ibk.at/bauinformatik/" target="_blank" rel="noopener">Offizielle Infos zu Bauinformatik <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <p class="branch-contact"><span>Kontakt</span> Arch. Dipl.-Ing. Günther Eberharter · <a href="mailto:av.hochbau@htl-ibk.at">av.hochbau@htl-ibk.at</a> · <a href="tel:+4350902811202">+43 5090 2811-202</a></p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </article>
+
+        <article class="branch-panel" id="branch-panel-informatik" role="tabpanel" aria-labelledby="branch-tab-informatik" tabindex="0" style="--branch:#4fd8ff;--branch-rgb:79,216,255" hidden>
+          <div class="branch-media">
+            <img src="./assets/informatik-gruppe.webp" alt="Erster Informatik-Jahrgang der HTL mit dem Banner „Neue Abteilung ab Herbst 2024: Informatik“" width="1400" height="788" loading="lazy">
+            <span class="branch-flag">Höhere Abteilung · seit 2024</span>
+            <span class="branch-media-index" aria-hidden="true">02</span>
+          </div>
+          <div class="branch-content">
+            <p class="branch-kicker">Höhere Abteilung · Informatik</p>
+            <h3>Informatik</h3>
+            <p class="branch-lead">Du willst nicht nur Programme benutzen, sondern bauen, was andere nutzen.</p>
+            <p class="branch-text">Seit 2024 gibt es die Höhere Abteilung Informatik – als erste höhere HTL-Abteilung für Informatik in Tirol. In fünf Jahren tauchst du in Programmierung, Web, Datenbanken, KI, Netzwerke und Cyber Security ein. Dazu kommen Wirtschaft und Projektmanagement – damit du weißt, wie IT-Projekte wirklich funktionieren.</p>
+            <ul class="chip-list" aria-label="Themen in Informatik"><li>Python &amp; Java</li><li>Web &amp; Mobile</li><li>KI &amp; Data Science</li><li>Netzwerke &amp; Security</li><li>UX/UI</li><li>ERP/SAP</li><li>Game Design</li></ul>
+            <div class="branch-learn">
+              <h4>Das lernst du</h4>
+              <ul class="check-list two-col"><li>Programme, Apps und Websites entwickeln</li><li>Netzwerke aufbauen und absichern</li><li>Daten analysieren und KI einsetzen</li><li>Projekte planen, kalkulieren und präsentieren</li></ul>
+            </div>
+            <p class="branch-next"><strong>Und danach?</strong> Softwareentwicklung, IT-Security, Cloud &amp; Netzwerktechnik, Data Science, Studium oder Gründung – mit HTL-Matura und Praxis im Rucksack.</p>
+            <div class="branch-foot">
+              <a class="text-link" href="https://www.htl-ibk.at/informatik/" target="_blank" rel="noopener">Offizielle Infos zu Informatik <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+              <p class="branch-contact"><span>Kontakt</span> Mag. Markus Strobl · <a href="mailto:informatik@htl-ibk.at">informatik@htl-ibk.at</a> · <a href="tel:+4350902811204">+43 5090 2811-204</a></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="branch-panel" id="branch-panel-design" role="tabpanel" aria-labelledby="branch-tab-design" tabindex="0" style="--branch:#ff8fd0;--branch-rgb:255,143,208" hidden>
+          <div class="branch-media">
+            <img src="./assets/design-htl.webp" alt="Design-Gruppe der HTL vor dem WEISSRAUMforum bei einer Exkursion" width="1280" height="960" loading="lazy">
+            <span class="branch-flag">Design · 3 Fachrichtungen</span>
+            <span class="branch-media-index" aria-hidden="true">03</span>
+          </div>
+          <div class="branch-content">
+            <p class="branch-kicker">Zweig 03 · Abteilung Design</p>
+            <h3>Design</h3>
+            <p class="branch-lead">Gestalten mit Kopf, Hand und digitalem Werkzeug.</p>
+            <p class="branch-text">Die Abteilung Design hat drei Fachrichtungen: Grafik und Kommunikationsdesign, Angewandte Malerei – Oberflächendesign – Restaurierungstechnik sowie Bildhauerei und Objektdesign. Was sie verbindet: Du entwickelst Ideen, gibst ihnen eine Form und setzt sie mit deinen Händen oder digitalen Werkzeugen um – oft in echten Projekten mit Auftraggeber:innen.</p>
+            <p class="branch-hint"><strong>Eignungstest:</strong> Für die Aufnahme in den Zweig Design nötig – nächster Termin: Samstag, 23. Jänner 2027.</p>
+            <p class="branch-next"><strong>Und danach?</strong> Grafikdesign, Art Direction, Webdesign, Restaurierung, Produktdesign, Bildhauerei, Kunsthandwerk oder Studium.</p>
+            <div class="branch-foot">
+              <a class="text-link" href="https://www.htl-ibk.at/design/" target="_blank" rel="noopener">Offizielle Infos zu Design <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+            </div>
+          </div>
+
+          <div class="sub-explorer">
+            <div class="sub-head">
+              <p class="sub-kicker">Unterzweige in Design</p>
+              <p class="sub-lead">Drei Fachrichtungen mit eigenem Profil – und für alle drei gilt der Eignungstest.</p>
+            </div>
+            <div class="sub-tabs" role="tablist" aria-label="Unterzweige in Design">
+              <button class="sub-tab is-active" id="sub-tab-grafik" role="tab" aria-selected="true" aria-controls="sub-panel-grafik" tabindex="0" type="button" style="--branch:#ff8fd0;--branch-rgb:255,143,208">
+                <span class="sub-tab-index">01</span>
+                <span class="sub-tab-copy"><strong>Grafik und Kommunikationsdesign</strong><small>Marken · Print · Web · Fotografie</small></span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+              <button class="sub-tab" id="sub-tab-malerei" role="tab" aria-selected="false" aria-controls="sub-panel-malerei" tabindex="-1" type="button" style="--branch:#b79cff;--branch-rgb:183,156,255">
+                <span class="sub-tab-index">02</span>
+                <span class="sub-tab-copy"><strong>Angewandte Malerei, Oberflächendesign und Restaurierungstechnik</strong><small>Farbe · Oberfläche · Denkmalschutz</small></span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+              <button class="sub-tab" id="sub-tab-bildhauerei" role="tab" aria-selected="false" aria-controls="sub-panel-bildhauerei" tabindex="-1" type="button" style="--branch:#ff9d73;--branch-rgb:255,157,115">
+                <span class="sub-tab-index">03</span>
+                <span class="sub-tab-copy"><strong>Bildhauerei und Objektdesign</strong><small>Holz · Stein · Keramik · Metall</small></span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+            </div>
+            <div class="sub-panels">
+              <article class="sub-panel is-active" id="sub-panel-grafik" role="tabpanel" aria-labelledby="sub-tab-grafik" tabindex="0" style="--branch:#ff8fd0;--branch-rgb:255,143,208">
+                <div class="sub-media">
+                  <img src="./assets/grafik-design.webp" alt="Grafik-Design-Schüler:innen mit einer überdimensionalen Bleistift-Skulptur vor der Schule" width="1280" height="960" loading="lazy">
+                  <span class="branch-flag">Design · Grafik</span>
+                  <span class="branch-media-index" aria-hidden="true">01</span>
+                </div>
+                <div class="sub-content">
+                  <p class="branch-kicker">Design · Grafik- und Kommunikationsdesign</p>
+                  <h4 class="sub-name">Grafik und Kommunikationsdesign</h4>
+                  <p class="branch-lead">Ideen, die gesehen werden.</p>
+                  <p class="branch-text">Ob Firmenzeichen, Plakat, Magazin, Website oder App: Du lernst, Botschaften visuell zu denken und mit Typografie, Bild, Farbe und Layout überzeugend umzusetzen – analog und digital. Von der Gestaltung von Printmedien bis zu Multimediaanwendungen wie Webseiten, Animationen und Interfaces; Fotografie und reale Projekte mit der Wirtschaft gehören dazu.</p>
+                  <ul class="chip-list" aria-label="Themen in Grafik und Kommunikationsdesign"><li>Branding</li><li>Typografie</li><li>Print &amp; Editorial</li><li>Web &amp; Interface</li><li>Animation</li><li>Fotografie</li></ul>
+                  <div class="branch-learn">
+                    <h5>Das lernst du</h5>
+                    <ul class="check-list two-col"><li>Marken und visuelle Identitäten entwickeln</li><li>Layouts für Print und Digital gestalten</li><li>Mit Typografie und Fotografie arbeiten</li><li>Webseiten und Interfaces designen</li></ul>
+                  </div>
+                  <p class="branch-next"><strong>Und danach?</strong> Grafikdesign, Art Direction, Webdesign, Branding, Werbung, Animation oder Studium.</p>
+                  <div class="branch-foot">
+                    <a class="text-link" href="https://www.htl-ibk.at/grafik-design/" target="_blank" rel="noopener">Offizielle Infos zu Grafik Design <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <p class="branch-contact"><span>Kontakt</span> Dipl.-Des. Martina Messner MA · <a href="mailto:martina.messner@htl-ibk.at">martina.messner@htl-ibk.at</a></p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="sub-panel" id="sub-panel-malerei" role="tabpanel" aria-labelledby="sub-tab-malerei" tabindex="0" style="--branch:#b79cff;--branch-rgb:183,156,255" hidden>
+                <div class="sub-media">
+                  <img src="./assets/malerei-hinterglas.webp" alt="Hinterglasmalerei mit einer orangen Lilie aus dem Malerei-Unterricht" width="1200" height="900" loading="lazy">
+                  <span class="branch-flag">Design · Malerei</span>
+                  <span class="branch-media-index" aria-hidden="true">02</span>
+                </div>
+                <div class="sub-content">
+                  <p class="branch-kicker">Design · Angewandte Malerei</p>
+                  <h4 class="sub-name">Angewandte Malerei, Oberflächendesign und Restaurierungstechnik</h4>
+                  <p class="branch-lead">Oberflächen, die erzählen.</p>
+                  <p class="branch-text">Ob Innenraum, Objekt oder öffentlicher Raum: Du gestaltest Oberflächen mit Funktions- und Designanspruch und lernst Gestaltung, Material, Technik, Form und Farbe in ihrer Wechselwirkung kennen. Ein Schwerpunkt liegt auf interdisziplinärem Denkmalschutz und Restaurierung – in der Restaurierungswerkstätte arbeitest du mit dem Bundesdenkmalamt zusammen. Projekte mit der Wirtschaft und öffentlichen Institutionen gehören dazu.</p>
+                  <ul class="chip-list" aria-label="Themen in Angewandter Malerei"><li>Oberflächendesign</li><li>Freskomalerei</li><li>Historische Maltechniken</li><li>Vergoldung</li><li>Schilderherstellung</li><li>Denkmalschutz &amp; Restaurierung</li></ul>
+                  <div class="branch-learn">
+                    <h5>Das lernst du</h5>
+                    <ul class="check-list two-col"><li>Oberflächen im Raum und am Objekt gestalten</li><li>Mit Farbe, Material und historischen Techniken arbeiten</li><li>Konservieren und restaurieren mit dem Bundesdenkmalamt</li><li>Projekte mit Institutionen und der Wirtschaft umsetzen</li></ul>
+                  </div>
+                  <p class="branch-next"><strong>Und danach?</strong> Oberflächendesign, Raumgestaltung, Restaurierung, Bühnenbild, Messebau, Schilderherstellung, freie Kunst oder Studium.</p>
+                  <div class="branch-foot">
+                    <a class="text-link" href="https://www.htl-ibk.at/malerei-design/" target="_blank" rel="noopener">Offizielle Infos zu Malerei Design <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <p class="branch-contact"><span>Kontakt</span> Dipl.-Des. Martina Messner MA · <a href="mailto:martina.messner@htl-ibk.at">martina.messner@htl-ibk.at</a></p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="sub-panel" id="sub-panel-bildhauerei" role="tabpanel" aria-labelledby="sub-tab-bildhauerei" tabindex="0" style="--branch:#ff9d73;--branch-rgb:255,157,115" hidden>
+                <div class="sub-media">
+                  <img src="./assets/bildhauerei-ton.webp" alt="Tonmodell eines Steinbocks entsteht in der Objekt-Design-Werkstatt" width="1100" height="935" loading="lazy">
+                  <span class="branch-flag">Design · Bildhauerei</span>
+                  <span class="branch-media-index" aria-hidden="true">03</span>
+                </div>
+                <div class="sub-content">
+                  <p class="branch-kicker">Design · Bildhauerei und Objektdesign</p>
+                  <h4 class="sub-name">Bildhauerei und Objektdesign</h4>
+                  <p class="branch-lead">Formen mit Charakter.</p>
+                  <p class="branch-text">Du verbindest bildhauerische Gestaltungsprinzipien mit traditionellen und neuen Materialien – von Holz und Stein über Keramik bis zu Metall und Kunststoff. Neben klassischen analogen Entwurfsmethoden und dreidimensionalen Modellen kommen digitale Werkzeuge und virtuelle Realitäten zum Einsatz. In den Werkstätten für Holz, Stein, Keramik, Metall und Modelle entstehen Skulpturen, Schmuck und Prototypen.</p>
+                  <ul class="chip-list" aria-label="Themen in Bildhauerei und Objektdesign"><li>Bildhauerei</li><li>Keramik</li><li>Schmuckdesign</li><li>Objektdesign</li><li>3D &amp; Virtual Reality</li><li>Modellbau</li></ul>
+                  <div class="branch-learn">
+                    <h5>Das lernst du</h5>
+                    <ul class="check-list two-col"><li>In Holz, Stein, Keramik, Metall und Kunststoff gestalten</li><li>Objekte entwerfen und als Prototyp bauen</li><li>Analog und digital modellieren und rendern</li><li>Handwerkliche Techniken professionell einsetzen</li></ul>
+                  </div>
+                  <p class="branch-next"><strong>Und danach?</strong> Produktdesign, Schmuckdesign, Bildhauerei, Restaurierung, Bühnenbild, 3D-Bereich oder Studium.</p>
+                  <div class="branch-foot">
+                    <a class="text-link" href="https://www.htl-ibk.at/objekt-design/" target="_blank" rel="noopener">Offizielle Infos zu Objekt Design <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <p class="branch-contact"><span>Kontakt</span> Dipl.-Des. Martina Messner MA · <a href="mailto:martina.messner@htl-ibk.at">martina.messner@htl-ibk.at</a></p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== LINKS ============================== -->
+<section class="section links" id="links" aria-labelledby="linksTitle">
+  <div class="wrap">
+    <div class="section-head split">
+      <div class="reveal">
+        <p class="kicker">Alle Links auf einen Blick</p>
+        <h2 id="linksTitle">Direkt zur Quelle.</h2>
+      </div>
+      <div class="section-head-side reveal">
+        <p class="section-lead">Stundentafeln, Termine, Zweige und die offizielle Homepage: Hier findest du jeden offiziellen Link der HTL Bau Informatik Design an einem Ort.</p>
+      </div>
+    </div>
+
+    <div class="links-grid reveal">
+      <div class="link-card" style="--cat:#ffb454;--cat-rgb:255,180,84">
+        <p class="link-card-head"><span>01</span><strong>Zweige &amp; Fachrichtungen</strong></p>
+        <ul class="link-list">
+          <li><a href="https://www.htl-ibk.at/bautechnik/" target="_blank" rel="noopener"><span>Bautechnik</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/hochbau/" target="_blank" rel="noopener"><span>Hochbau</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/tiefbau/" target="_blank" rel="noopener"><span>Tiefbau</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/bauinformatik/" target="_blank" rel="noopener"><span>Bauinformatik</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/informatik/" target="_blank" rel="noopener"><span>Informatik</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/design/" target="_blank" rel="noopener"><span>Design</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/grafik-design/" target="_blank" rel="noopener"><span>Grafik Design</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/malerei-design/" target="_blank" rel="noopener"><span>Malerei Design</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/objekt-design/" target="_blank" rel="noopener"><span>Objekt Design</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+        </ul>
+      </div>
+
+      <div class="link-card" style="--cat:#b79cff;--cat-rgb:183,156,255">
+        <p class="link-card-head"><span>02</span><strong>Stundentafeln</strong></p>
+        <ul class="link-list">
+          <li><a href="https://www.htl-ibk.at/wp-content/uploads/2023/10/Stundentafel_Bautechnik_Hochbau.pdf" target="_blank" rel="noopener"><span>Hochbau <em>PDF</em></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/wp-content/uploads/2023/10/Stundentafel_Bautechnik_Tiefbau.pdf" target="_blank" rel="noopener"><span>Tiefbau <em>PDF</em></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/wp-content/uploads/2025/11/Stundentafel_Bauinformatik.pdf" target="_blank" rel="noopener"><span>Bauinformatik <em>PDF</em></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/wp-content/uploads/2023/10/Stundentafel_Informatik.pdf" target="_blank" rel="noopener"><span>Informatik <em>PDF</em></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/wp-content/uploads/2023/10/Stundentafel_Design_Grafik.pdf" target="_blank" rel="noopener"><span>Grafik Design <em>PDF</em></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/wp-content/uploads/2023/10/Stundentafel_Design_Malerei.pdf" target="_blank" rel="noopener"><span>Malerei Design <em>PDF</em></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/wp-content/uploads/2023/10/Stundentafel_Design_Objekt.pdf" target="_blank" rel="noopener"><span>Objekt Design <em>PDF</em></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/wp-content/uploads/2026/01/Lehrplan_1.10_Informatik.pdf" target="_blank" rel="noopener"><span>Lehrplan Informatik 2021 <em>PDF</em></span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+        </ul>
+      </div>
+
+      <div class="link-card" style="--cat:#4fd8ff;--cat-rgb:79,216,255">
+        <p class="link-card-head"><span>03</span><strong>Anmeldung &amp; Termine</strong></p>
+        <ul class="link-list">
+          <li><a href="https://www.htl-ibk.at/anmeldung/" target="_blank" rel="noopener"><span>Schulanmeldung 2027/28</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/termine/" target="_blank" rel="noopener"><span>Termine der Schule</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/eignungstest-7" target="_blank" rel="noopener"><span>Eignungstest Design</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/schnuppertage/" target="_blank" rel="noopener"><span>Schnuppertage</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://schnuppertage.info/" target="_blank" rel="noopener"><span>Schnuppertermine &amp; Anmeldung</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://htlbid.at/schnuppertermine" target="_blank" rel="noopener"><span>Schnuppertermine HTL Tirol</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/tag-der-offenen-tuer/" target="_blank" rel="noopener"><span>Tag der offenen Tür</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/news/" target="_blank" rel="noopener"><span>News &amp; Projekte</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+        </ul>
+      </div>
+
+      <div class="link-card" style="--cat:#6ee7b7;--cat-rgb:110,231,183">
+        <p class="link-card-head"><span>04</span><strong>Schule &amp; Weiterbildung</strong></p>
+        <ul class="link-list">
+          <li><a href="https://www.htl-ibk.at/" target="_blank" rel="noopener"><span>Offizielle Homepage</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/kontakt/" target="_blank" rel="noopener"><span>Kontakt</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/schulleitung/" target="_blank" rel="noopener"><span>Schulleitung</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/about-us/" target="_blank" rel="noopener"><span>Über uns</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/abendschule/" target="_blank" rel="noopener"><span>Abendschule &amp; Kolleg</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/abendkolleg-game-design-usability-engineering/" target="_blank" rel="noopener"><span>Abendkolleg Game Design</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/hochschulstudiengaenge/" target="_blank" rel="noopener"><span>Hochschulstudiengänge</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/interesse/" target="_blank" rel="noopener"><span>Interesse an der HTL</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+          <li><a href="https://www.htl-ibk.at/impressum/" target="_blank" rel="noopener"><span>Impressum</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="links-note">Alle Links führen auf htl-ibk.at oder zu den offiziellen Seiten der Schule. Stand: Dezember 2026.</p>
+  </div>
+</section>
+
+<!-- ============================== SCHNUPPERN / VISIT ============================== -->
+<section class="section visit" id="schnuppern" aria-labelledby="visitTitle">
+  <div class="wrap">
+    <div class="visit-head">
+      <div class="reveal">
+        <p class="kicker kicker-light">Komm vorbei</p>
+        <h2 id="visitTitle">Erlebe die HTL<br>mit eigenen Augen.</h2>
+      </div>
+      <div class="reveal">
+        <p class="section-lead">Der beste Weg, eine Schule kennenzulernen? Reingehen, mitmachen, Fragen stellen. An unseren Schnuppertagen bist du von 08:15 bis ca. 11:45 Uhr dabei – und probierst echte Aufgaben aus.</p>
+        <div class="visit-actions">
+          <a class="btn btn-primary btn-lg" href="https://schnuppertage.info/" target="_blank" rel="noopener">Schnuppertag anmelden <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+          <a class="btn btn-ghost-light btn-lg" href="https://htlbid.at/schnuppertermine" target="_blank" rel="noopener">Alle Termine ansehen</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="visit-grid">
+      <div class="visit-days reveal">
+        <h3>Welcher Tag passt zu welchem Zweig?</h3>
+        <ul class="day-list">
+          <li style="--day:#ffb454"><span class="day">Montag</span><strong>Bau</strong><span class="day-note">Bautechnik: Hochbau, Tiefbau und Bauinformatik</span></li>
+          <li style="--day:#ff8fd0"><span class="day">Mittwoch</span><strong>Design</strong><span class="day-note">Grafik und Kommunikationsdesign, Angewandte Malerei – Oberflächendesign oder Bildhauerei – Objektdesign</span></li>
+          <li style="--day:#4fd8ff"><span class="day">Donnerstag</span><strong>Informatik</strong><span class="day-note">Programmieren, Netzwerke, KI</span></li>
+          <li style="--day:#b79cff"><span class="day">Freitag</span><strong>Design</strong><span class="day-note">Angewandte Malerei – Oberflächendesign</span></li>
+        </ul>
+        <p class="visit-small">Schnuppertage finden jedes Schuljahr von Oktober bis zu den Semesterferien statt. Die Wochentage entsprechen dem aktuellen Stand der offiziellen Seite – bitte prüfe die genauen Termine dort.</p>
+
+        <div class="visit-steps">
+          <div class="visit-step"><span>01</span><div><strong>Termin auswählen</strong><p>Passender Tag und Zweig – die Termine findest du auf der offiziellen Schnupperseite.</p></div></div>
+          <div class="visit-step"><span>02</span><div><strong>Anmelden</strong><p>Sichere dir deinen Platz über schnuppertage.info.</p></div></div>
+          <div class="visit-step"><span>03</span><div><strong>Vorbeikommen</strong><p>Gute Laune, eine Jause und Neugierde mitnehmen. Zum Abschluss gibt es ein Goodie-Bag mit allen Infos.</p></div></div>
+        </div>
+
+        <div class="visit-notes">
+          <div class="visit-note">
+            <span class="visit-note-kicker">Anmeldung 2027/28</span>
+            <strong>15. Februar – 5. März 2027</strong>
+            <p>Online anmelden und mit deinen Eltern in der Direktion vorbeikommen. <a href="https://www.htl-ibk.at/anmeldung/" target="_blank" rel="noopener">Alle Infos zur Anmeldung</a></p>
+          </div>
+          <div class="visit-note">
+            <span class="visit-note-kicker">Eignungstest Design</span>
+            <strong>Samstag, 23. Jänner 2027</strong>
+            <p>Für die Aufnahme in die Abteilung Design, 08:00 bis ca. 13:00 Uhr. Anmeldung bis 21. Jänner 2027, 16:00 Uhr. <a href="https://www.htl-ibk.at/eignungstest-7" target="_blank" rel="noopener">Infos &amp; Anmeldung</a></p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="visit-card reveal">
+        <div class="visit-photo">
+          <img src="./assets/schnuppertag.webp" alt="Computerraum mit iMacs an der HTL Bau Informatik Design" width="1200" height="675" loading="lazy">
+          <span class="photo-note">Foto: htl-ibk.at</span>
+        </div>
+        <div class="visit-contact">
+          <p class="kicker kicker-light">Dein Kontakt</p>
+          <h3>HTL Bau Informatik Design</h3>
+          <ul class="contact-list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Trenkwalderstraße 2<br>6020 Innsbruck</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span><a href="tel:+4350902811">+43 5090 2811</a></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span><a href="mailto:direktion@htl-ibk.at">direktion@htl-ibk.at</a></span></li>
+          </ul>
+          <div class="contact-person">
+            <p><strong>Direktion:</strong> Dipl.-Ing. Christian Eberl</p>
+            <p>Fragen zu einem bestimmten Zweig? Die Kontaktdaten findest du bei jedem Zweig und auf der <a href="https://www.htl-ibk.at/kontakt/" target="_blank" rel="noopener">offiziellen Kontaktseite</a>.</p>
+          </div>
+          <a class="btn btn-ghost-light btn-sm btn-block" href="https://www.google.com/maps/search/?api=1&amp;query=HTL+Bau+Informatik+Design+Trenkwalderstra%C3%9Fe+2+6020+Innsbruck" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Route in Google Maps planen</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SCHULE ============================== -->
+<section class="section school" id="schule" aria-labelledby="schuleTitle">
+  <div class="wrap">
+    <div class="school-grid">
+      <div class="school-visual reveal">
+        <div class="school-photo">
+          <img src="./assets/schule.webp" alt="Schulgebäude der HTL Bau Informatik Design an der Trenkwalderstraße in Innsbruck" width="1400" height="788" loading="lazy">
+          <span class="photo-note">Foto: htl-ibk.at</span>
+        </div>
+        <div class="school-float school-float-a"><strong>seit 1884</strong><span>Geschichte, die verbindet</span></div>
+        <div class="school-float school-float-b"><strong>3 Zweige</strong><span>unter einem Dach</span></div>
+      </div>
+      <div class="school-copy reveal">
+        <p class="kicker">Die Schule</p>
+        <h2 id="schuleTitle">Drei Zweige. Ein Dach.</h2>
+        <p>Seit 1884 gibt es die HTL Bau Informatik Design. Seit 1974 sind wir in der Trenkwalderstraße in Innsbruck zu Hause – mit Werkstätten, Laboren und den Alpen vor der Tür.</p>
+        <p>Hier lernen Bau, Informatik und Design unter einem Dach. Alle höheren Abteilungen schließen nach fünf Jahren mit der Reife- und Diplomprüfung ab – Berufsqualifikation und Studienberechtigung zugleich.</p>
+        <div class="pillars">
+          <div class="pillar"><span class="pillar-icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"/></svg></span><div><strong>Drei Zweige</strong><span>Bau, Informatik und Design</span></div></div>
+          <div class="pillar"><span class="pillar-icon" aria-hidden="true"><svg class="icon"><use href="#i-code"/></svg></span><div><strong>Informatik im Fokus</strong><span>97 Wochenstunden in Summe über fünf Jahre</span></div></div>
+          <div class="pillar"><span class="pillar-icon" aria-hidden="true"><svg class="icon"><use href="#i-users"/></svg></span><div><strong>Lehrpersonen aus der Praxis</strong><span>Erfahrung aus Bauwirtschaft, IT, Kreativwirtschaft und Kunst</span></div></div>
+          <div class="pillar"><span class="pillar-icon" aria-hidden="true"><svg class="icon"><use href="#i-trophy"/></svg></span><div><strong>HTL-Matura</strong><span>Berufsqualifikation und Studienberechtigung zugleich</span></div></div>
+        </div>
+        <a class="text-link" href="https://www.htl-ibk.at/about-us/" target="_blank" rel="noopener">Mehr über die Schule <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== EINBLICKE / PROJEKTE ============================== -->
+<section class="section projects" id="projekte" aria-labelledby="projekteTitle">
+  <div class="wrap">
+    <div class="section-head split">
+      <div class="reveal">
+        <p class="kicker">Einblicke</p>
+        <h2 id="projekteTitle">Was bei uns<br>wirklich passiert.</h2>
+      </div>
+      <div class="section-head-side reveal">
+        <p class="section-lead">Echte Projekte aus allen drei Zweigen – von der Volksschule Reith bis zur BIM World in München. Vier Beispiele, die zeigen, wie bei uns gearbeitet wird.</p>
+        <a class="text-link" href="https://www.htl-ibk.at/news/" target="_blank" rel="noopener">Alle Projekte &amp; News auf htl-ibk.at <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+      </div>
+    </div>
+
+    <div class="insight-grid reveal">
+      <article class="insight-card" style="--cat:#ffb454;--cat-rgb:255,180,84">
+        <div class="insight-media"><img src="./assets/projekt-reith.webp" alt="Rendering des Projekts Volksschule Reith bei Seefeld" width="550" height="293" loading="lazy"></div>
+        <div class="insight-body">
+          <p class="insight-meta"><span>Hochbau</span><span>Schuljahr 2023/24</span></p>
+          <h3>Volksschule Reith bei Seefeld</h3>
+          <a class="insight-link" href="https://www.htl-ibk.at/project/planung-volkschule-reith-bei-seefeld/" target="_blank" rel="noopener">Projekt ansehen <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        </div>
+      </article>
+      <article class="insight-card" style="--cat:#4fd8ff;--cat-rgb:79,216,255">
+        <div class="insight-media"><img src="./assets/projekt-hackathon.webp" alt="Zwei Schüler:innen mit Urkunden beim Tirol Hackathon" width="900" height="562" loading="lazy"></div>
+        <div class="insight-body">
+          <p class="insight-meta"><span>Informatik</span><span>November 2026</span></p>
+          <h3>Tirol Hackathon</h3>
+          <a class="insight-link" href="https://www.htl-ibk.at/project/htltirol-hackathon/" target="_blank" rel="noopener">Projekt ansehen <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        </div>
+      </article>
+      <article class="insight-card" style="--cat:#ff8fd0;--cat-rgb:255,143,208">
+        <div class="insight-media"><img src="./assets/projekt-kreativchallenge.webp" alt="Gemaltes Alpenpanorama mit Seilbahn zur KreativChallenge Wintertourismus" width="900" height="562" loading="lazy"></div>
+        <div class="insight-body">
+          <p class="insight-meta"><span>Grafik Design</span><span>Dezember 2026</span></p>
+          <h3>KreativChallenge Wintertourismus</h3>
+          <a class="insight-link" href="https://www.htl-ibk.at/4ahgk-und-4bhgk-bei-der-kreativchallenge-zu-nachhaltigem-wintertourismus/" target="_blank" rel="noopener">Projekt ansehen <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        </div>
+      </article>
+      <article class="insight-card" style="--cat:#b79cff;--cat-rgb:183,156,255">
+        <div class="insight-media"><img src="./assets/projekt-weihnachtsbaum.webp" alt="Weihnachtsbaum-Installation im Hotel Penz" width="480" height="329" loading="lazy"></div>
+        <div class="insight-body">
+          <p class="insight-meta"><span>Objekt Design</span><span>Dezember 2025</span></p>
+          <h3>Weihnachtsbaum im Hotel Penz</h3>
+          <a class="insight-link" href="https://www.htl-ibk.at/project/weihnachtsbaum-im-hotel-penz/" target="_blank" rel="noopener">Projekt ansehen <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ORIENTIERUNG / QUIZ ============================== -->
+<section class="section quiz-section" id="orientierung" aria-labelledby="quizTitle">
+  <div class="wrap">
+    <div class="section-head split">
+      <div class="reveal">
+        <p class="kicker">Deine Interessen</p>
+        <h2 id="quizTitle">Welcher Zweig<br>passt zu dir?</h2>
+      </div>
+      <div class="section-head-side reveal">
+        <p class="section-lead">Vier kurze Fragen, eine Minute Zeit – und ein erster Hinweis, wo du an der HTL aufblühen könntest. Keine offizielle Eignungsprüfung, nur für dich.</p>
+      </div>
+    </div>
+
+    <div class="quiz-grid reveal">
+      <div class="quiz-card" id="quizCard">
+        <div class="quiz-top">
+          <span class="mono" id="quizStep" aria-live="polite">Frage 1 von 4</span>
+          <div class="quiz-progress" role="progressbar" aria-label="Fortschritt im Interessencheck" aria-valuemin="0" aria-valuemax="4" aria-valuenow="1"><i id="quizBar"></i></div>
+        </div>
+        <div id="quizBody">
+          <h3 id="quizQuestion">Was würdest du an einem freien Nachmittag am liebsten bauen?</h3>
+          <div class="quiz-choices" id="quizChoices"></div>
+        </div>
+        <div class="quiz-foot">
+          <button class="btn btn-ghost btn-sm" id="quizBack" type="button" disabled>Zurück</button>
+          <button class="text-btn" id="quizReset" type="button">Neu starten</button>
+        </div>
+      </div>
+
+      <aside class="quiz-aside">
+        <p class="kicker kicker-light">Nächster Schritt</p>
+        <h3>Lieber live ausprobieren?</h3>
+        <p>Ein Schnuppertag sagt mehr als hundert Fragebögen. Komm vorbei, schau dir Labore und Werkstätten an und mach bei einer echten Aufgabe mit.</p>
+        <ul class="aside-facts">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span>Schnuppertage von Oktober bis zu den Semesterferien</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>08:15 bis ca. 11:45 Uhr</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Hauptgebäude, 1. Stock, Direktion</span></li>
+        </ul>
+        <a class="btn btn-primary" href="https://schnuppertage.info/" target="_blank" rel="noopener">Schnuppertag anmelden <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        <p class="aside-note">Deine Antworten bleiben in deinem Browser und werden nicht gespeichert oder gesendet.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section class="section faq" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap faq-grid">
+    <div class="faq-intro reveal">
+      <p class="kicker">Gut zu wissen</p>
+      <h2 id="faqTitle">Fragen, die<br>du vielleicht hast.</h2>
+      <p class="section-lead">Die wichtigsten Antworten für deinen Start an der HTL. Für alles Weitere sind wir gerne persönlich für dich da.</p>
+      <a class="text-link" href="https://www.htl-ibk.at/kontakt/" target="_blank" rel="noopener">Zur offiziellen Kontaktseite <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+    </div>
+    <div class="faq-list reveal">
+      <details class="faq-item" open>
+        <summary>Wie läuft die Anmeldung?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Der Anmeldezeitraum für das Schuljahr 2027/28 läuft von <strong>15. Februar bis 5. März 2027</strong>. Du füllst das Online-Formular aus und kommst mit deinen Eltern im Anmeldezeitraum in der Direktion vorbei. Alle Details findest du auf <a href="https://www.htl-ibk.at/anmeldung/" target="_blank" rel="noopener">htl-ibk.at/anmeldung</a>.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Brauche ich einen Eignungstest?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Für den Zweig Design ja: Der Eignungstest für 2027/28 findet am <strong>Samstag, 23. Jänner 2027</strong> statt – für Grafik und Kommunikationsdesign, Angewandte Malerei – Oberflächendesign – Restaurierungstechnik sowie Bildhauerei und Objektdesign. Für Bau (Bautechnik) und Informatik gibt es keinen Eignungstest. Eine Aufnahmeprüfung in Deutsch, Englisch oder Mathematik kann dazukommen, wenn du im Jahreszeugnis der Mittelschule in der Einstufung „Standard“ die Note Befriedigend oder Genügend hast.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Brauche ich Vorkenntnisse im Programmieren?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Nein. In der Informatik starten wir bei den Grundlagen und bauen dein Wissen Schritt für Schritt auf. Ein Eignungstest ist dafür nicht nötig.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Welche Zweige gibt es?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Drei Zweige mit sieben Fachrichtungen: <strong>Bau</strong> (Bautechnik) mit Hochbau, Tiefbau und Bauinformatik – den Schwerpunkt wählst du ab dem 4. Jahrgang. <strong>Informatik</strong> ist ein eigener Zweig. <strong>Design</strong> hat drei Fachrichtungen: Grafik und Kommunikationsdesign, Angewandte Malerei – Oberflächendesign – Restaurierungstechnik sowie Bildhauerei und Objektdesign.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Wie viele Nachmittage habe ich Unterricht?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>In der Informatik hast du etwa zwei bis drei Nachmittage pro Woche, teilweise auch nur vierzehntägig – bis maximal 17:05 Uhr.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Kann ich Bau und Informatik verbinden?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Ja. Im Zweig Bau gibt es ab dem 4. Jahrgang den Schwerpunkt Bauinformatik. Dort verbindest du digitale Planung, Gebäudemodelle, BIM und Simulation mit bautechnischen Projekten.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Was kann ich nach der HTL-Matura machen?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Sehr viel. Die HTL-Matura ist Berufsqualifikation und Studienberechtigung zugleich. Du kannst direkt in den Beruf einsteigen oder an einer Universität bzw. Hochschule studieren. Nach entsprechender Berufspraxis kannst du außerdem den Titel Ingenieur:in führen.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FINAL CTA ============================== -->
+<section class="final-cta" aria-label="Einladung zum Schnuppertag">
+  <div class="wrap final-cta-inner reveal">
+    <div>
+      <p class="kicker kicker-dark">Dein nächster Schritt</p>
+      <h2>Finde den Zweig,<br>der zu dir passt.</h2>
+    </div>
+    <div class="final-cta-actions">
+      <a class="btn btn-dark btn-lg" href="https://schnuppertage.info/" target="_blank" rel="noopener">Schnuppertag sichern <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+      <a class="btn btn-outline-dark btn-lg" href="#zweige">Zweige entdecken</a>
+      <p>Oder komm direkt vorbei: Trenkwalderstraße 2, 6020 Innsbruck.</p>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="#top" aria-label="HTL Bau Informatik Design – zur Startseite">
+        <span class="brand-mark" aria-hidden="true">H<i>·</i></span>
+        <span class="brand-copy"><strong>HTL</strong><span>Bau · Informatik · Design</span></span>
+      </a>
+      <p>Eine Schule, drei Zweige und sieben Fachrichtungen. Wir zeigen, wie aus Neugierde Können wird – in Bau, Informatik und Design.</p>
+      <a class="footer-social" href="https://www.instagram.com/htlbauinformatikdesign/" target="_blank" rel="noopener">Instagram der Schule <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+    </div>
+    <nav class="footer-col" aria-label="Entdecken">
+      <h3>Entdecken</h3>
+      <a href="#zweige">Drei Zweige</a>
+      <a href="#links">Alle Links</a>
+      <a href="#schnuppern">Schnuppern &amp; Anmeldung</a>
+      <a href="#schule">Die Schule</a>
+      <a href="#projekte">Projekte</a>
+      <a href="#orientierung">Orientierungscheck</a>
+    </nav>
+    <nav class="footer-col" aria-label="Für Interessierte">
+      <h3>Für dich</h3>
+      <a href="#schnuppern">Schnuppertag</a>
+      <a href="#faq">Häufige Fragen</a>
+      <a href="https://schnuppertage.info/" target="_blank" rel="noopener">Schnuppertermine</a>
+      <a href="https://www.htl-ibk.at/anmeldung/" target="_blank" rel="noopener">Anmeldung 2027/28</a>
+      <a href="https://www.htl-ibk.at/interesse/" target="_blank" rel="noopener">Interesse an der HTL</a>
+    </nav>
+    <nav class="footer-col" aria-label="Offizielle Seiten">
+      <h3>Offizielle Seiten</h3>
+      <a href="https://www.htl-ibk.at/" target="_blank" rel="noopener">htl-ibk.at</a>
+      <a href="https://www.htl-ibk.at/bautechnik/" target="_blank" rel="noopener">Bau (Bautechnik)</a>
+      <a href="https://www.htl-ibk.at/informatik/" target="_blank" rel="noopener">Informatik</a>
+      <a href="https://www.htl-ibk.at/design/" target="_blank" rel="noopener">Design</a>
+      <a href="https://www.htl-ibk.at/kontakt/" target="_blank" rel="noopener">Kontakt</a>
+      <a href="https://www.htl-ibk.at/impressum/" target="_blank" rel="noopener">Impressum</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p><strong>Hinweis:</strong> Diese Website ist ein unabhängiges Konzept- und Präsentationsprojekt und keine offizielle Seite der HTL Bau Informatik Design. Verbindliche Informationen zu Ausbildung, Terminen und Anmeldung findest du auf <a href="https://www.htl-ibk.at/" target="_blank" rel="noopener">htl-ibk.at</a>.</p>
+    <p>Bilder: Fotos der HTL Bau Informatik Design von <a href="https://www.htl-ibk.at/" target="_blank" rel="noopener">htl-ibk.at</a>. Stand: Dezember 2026.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">JavaScript ist deaktiviert. Der Zweig-Explorer und der Interessencheck benötigen JavaScript. Alle offiziellen Informationen und Links findest du auf <a href="https://www.htl-ibk.at/">htl-ibk.at</a>.</div>
+</noscript>
+</body>
+</html>
